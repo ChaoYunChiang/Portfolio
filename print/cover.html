@@ -37,7 +37,7 @@ li i{display:block;font-style:normal;font-size:14px;color:#56605d;margin-top:2px
   </div>
   <h2>Contents</h2>
   <ol id="toc"></ol>
-  <div class="ft"><div><span>Website</span><b id="site"></b></div><div><span>Email</span>liamchiang1030@gmail.com</div></div>
+  <div class="ft"><div><span>Website</span><b id="site"></b></div><div><span>Email</span><b id="em"></b></div></div>
 </div>
 <script>
 var P={
@@ -53,6 +53,7 @@ var P={
 var ORDER={hci:['order','byacre','vr','cup','sb','mm','bw','vid'],creative:['sb','bw','mm','vid','order','byacre','cup','vr']};
 var v=(location.search.match(/v=(\w+)/)||[])[1]==='hci'?'hci':'creative';
 document.getElementById('toc').innerHTML=ORDER[v].map(function(k){var p=P[k];return '<li><div><b>'+p[0]+'</b><span>'+p[1]+'</span><i>'+p[2]+'</i></div></li>'}).join('');
+document.getElementById('em').textContent=atob('bGlhbWNoaWFuZzEwMzBAZ21haWwuY29t');
 document.getElementById('site').textContent=v==='hci'?'chaoyunchiang.github.io/Portfolio/hci.html':'chaoyunchiang.github.io/Portfolio/';
 </script>
 </body>
